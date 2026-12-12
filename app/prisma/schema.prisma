@@ -1,0 +1,121 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// BCS | BANK | NTRCA | GRADE
+model ExamFamily {
+  id        String     @id @default(cuid())
+  slug      String     @unique
+  nameBn    String
+  nameEn    String
+  examTypes ExamType[]
+}
+
+model Subject {
+  id        String          @id @default(cuid())
+  slug      String          @unique
+  nameBn    String
+  nameEn    String
+  topics    Topic[]
+  blueprint ExamBlueprint[]
+}
+
+model Topic {
+  id        String     @id @default(cuid())
+  subjectId String
+  slug      String     @unique
+  nameBn    String
+  nameEn    String
+  subject   Subject    @relation(fields: [subjectId], references: [id])
+  questions Question[]
+}
+
+model Question {
+  id          String            @id @default(cuid())
+  topicId     String
+  text        String
+  optionA     String
+  optionB     String
+  optionC     String
+  optionD     String
+  correct     Int // 0..3
+  explanation String?
+  difficulty  Int               @default(2) // 1 easy .. 3 hard
+  source      String? // e.g. "sample", "40th BCS"
+  topic       Topic             @relation(fields: [topicId], references: [id])
+  attemptQs   AttemptQuestion[]
+  bookmark    Bookmark?
+  reports     QuestionReport[]
+}
+
+model ExamType {
+  id           String          @id @default(cuid())
+  familyId     String
+  slug         String          @unique
+  nameBn       String
+  nameEn       String
+  durationMin  Int
+  totalMarks   Int
+  negativeMark Float           @default(0.5)
+  family       ExamFamily      @relation(fields: [familyId], references: [id])
+  blueprint    ExamBlueprint[]
+  attempts     Attempt[]
+}
+
+model ExamBlueprint {
+  id         String   @id @default(cuid())
+  examTypeId String
+  subjectId  String
+  count      Int
+  examType   ExamType @relation(fields: [examTypeId], references: [id])
+  subject    Subject  @relation(fields: [subjectId], references: [id])
+}
+
+// Personal single-user app: no User table.
+model Attempt {
+  id           String            @id @default(cuid())
+  mode         String // PRACTICE | TOPIC_EXAM | MOCK
+  title        String
+  examTypeId   String?
+  durationSec  Int?
+  negativeMark Float             @default(0)
+  startedAt    DateTime          @default(now())
+  submittedAt  DateTime?
+  score        Float?
+  examType     ExamType?         @relation(fields: [examTypeId], references: [id])
+  questions    AttemptQuestion[]
+}
+
+model AttemptQuestion {
+  id         String   @id @default(cuid())
+  attemptId  String
+  questionId String
+  order      Int
+  selected   Int?
+  flagged    Boolean  @default(false)
+  attempt    Attempt  @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  question   Question @relation(fields: [questionId], references: [id])
+
+  @@unique([attemptId, questionId])
+}
+
+model Bookmark {
+  id         String   @id @default(cuid())
+  questionId String   @unique
+  createdAt  DateTime @default(now())
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+}
+
+model QuestionReport {
+  id         String   @id @default(cuid())
+  questionId String
+  message    String
+  resolved   Boolean  @default(false)
+  createdAt  DateTime @default(now())
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+}

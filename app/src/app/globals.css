@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+/* ---- Design tokens: every colour in the UI comes from here, so light and dark stay in sync ---- */
+:root {
+  color-scheme: light;
+  --bg: #f5f7f9;
+  --surface: #ffffff;
+  --surface2: #eef1f5;
+  --line: #e1e5ea;
+  --line-strong: #c9d0d9;
+  --fg: #151a21;
+  --muted: #5b6573;
+  --brand: #0b7a5c;
+  --brand-strong: #086248;
+  --brand-soft: #e2f4ed;
+  --brand-ink: #0a6a50;
+  --on-brand: #ffffff;
+  --ok: #0f8a5f;
+  --ok-soft: #e0f4ea;
+  --bad: #b42323;
+  --bad-soft: #fdeaea;
+  --danger: #d92d33;
+  --warn: #8a5a00;
+  --warn-soft: #fdf2d8;
+  --warn-solid: #b86e00;
+}
+.dark {
+  color-scheme: dark;
+  --bg: #0e1217;
+  --surface: #161b22;
+  --surface2: #1e252e;
+  --line: #28303b;
+  --line-strong: #3a4553;
+  --fg: #e7ebf0;
+  --muted: #9ba6b5;
+  --brand: #2bb48a;
+  --brand-strong: #4cc9a1;
+  --brand-soft: #12332a;
+  --brand-ink: #5fd8b1;
+  --on-brand: #04201a;
+  --ok: #2bb48a;
+  --ok-soft: #112e24;
+  --bad: #ff8a8a;
+  --bad-soft: #3a1b1f;
+  --danger: #ef5459;
+  --warn: #f2bd4a;
+  --warn-soft: #382c10;
+  --warn-solid: #e5a62f;
+}
+
+@theme inline {
+  --font-sans: var(--font-sans-bn), system-ui, sans-serif;
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface2: var(--surface2);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-brand-soft: var(--brand-soft);
+  --color-brand-ink: var(--brand-ink);
+  --color-on-brand: var(--on-brand);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --color-danger: var(--danger);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-warn-solid: var(--warn-solid);
+}
+
+@layer base {
+  *, ::before, ::after { border-color: var(--line); }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans-bn), system-ui, sans-serif;
+    line-height: 1.6;
+  }
+  button, a, [role="button"] { -webkit-tap-highlight-color: transparent; }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: 6px; }
+  ::selection { background: var(--brand-soft); color: var(--brand-ink); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* Smooth theme switch, but not on first paint */
+html.theme-ready body, html.theme-ready header, html.theme-ready main * {
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+}
+
+@keyframes skeleton { 0% { opacity: .55 } 50% { opacity: 1 } 100% { opacity: .55 } }
+.skeleton { background: var(--surface2); border-radius: 12px; animation: skeleton 1.4s ease-in-out infinite; }

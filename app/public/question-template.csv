@@ -1,0 +1,4 @@
+subject,topic,question,optionA,optionB,optionC,optionD,correct,explanation,difficulty,source
+bd-affairs,bd-history,"বাংলাদেশের জাতীয় ফুল কোনটি?",শাপলা,গোলাপ,জবা,বেলি,A,শাপলা বাংলাদেশের জাতীয় ফুল।,1,my notes
+english,English Grammar,"Choose the correct sentence: ""She ___ a book.""",read,reads,reading,readed,B,"Third person singular takes -s.",2,sample
+math,Percentage,"৫০০-এর ১০% কত?",৫,৫০,১৫,৬০,B,,1,my notes
