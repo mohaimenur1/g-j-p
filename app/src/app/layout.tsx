@@ -24,6 +24,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   const lang = await getLang();
   const items = [
     { href: "/", label: tr("home", lang), icon: "home" as const },
+    { href: "/learn", label: lang === "bn" ? "শিখুন" : "Learn", icon: "learn" as const },
     { href: "/practice", label: tr("practice", lang), icon: "book" as const },
     { href: "/dashboard", label: tr("dashboard", lang), icon: "chart" as const },
     { href: "/saved", label: tr("saved", lang), icon: "star" as const },
