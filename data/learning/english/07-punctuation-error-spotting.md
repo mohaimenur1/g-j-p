@@ -105,6 +105,35 @@ minutes: 20
 - Because ও Since-এর পরে "so" নয়।
 - Superlative-এর পরে "than" নয়।
 
+## সমাধানের কৌশল
+
+**১) Error spotting (বাক্যের ভুল অংশ খোঁজা)**
+1. পুরো বাক্য একবার পড়ুন; যে অংশে "খটকা" লাগে তা চিহ্নিত করুন।
+2. এই চেকলিস্ট ক্রমে মিলান: (ক) subject-verb agreement, (খ) tense, (গ) preposition, (ঘ) article, (ঙ) pronoun case/number, (চ) adjective/adverb, (ছ) countable/uncountable।
+3. যে অংশে ভুল পেলেন তার letter দিন; ভুল না পেলে "No error"।
+- উদাহরণ: "(a) One of my friend / (b) lives in / (c) London / (d) No error" → "one of" + plural noun → (a) **friends** → উত্তর (a)।
+- উদাহরণ: "He is (a) taller than / (b) any other boy / (c) in his class. (d) No error" → ঠিক, উত্তর (d)।
+
+**সাধারণ ভুলের সংকেত**
+| বাক্যে দেখলে | সম্ভাব্য ভুল |
+|---|---|
+| each/every/neither + plural verb | agreement |
+| comparative + "than" ছাড়া / "more" + -er রূপ | comparative |
+| "since" + অতীত indefinite বাক্যে | tense |
+| "advices, informations" | uncountable |
+| "discuss about, return back, reply to a letter" ছাড়া | redundant preposition |
+| "me and him" subject-এ | pronoun case |
+
+**২) Punctuation**
+1. Statement শেষে full stop; প্রশ্নে ?; আবেগে !।
+2. Comma: তালিকা, সম্বোধন, তুচ্ছ সংযোজক clause, বাক্যের শুরুর phrase-এর পর।
+3. Apostrophe: মালিকানা (boy's), সংক্ষেপ (don't); **its** (মালিকানা, apostrophe ছাড়া) vs **it's** (it is)।
+4. Semicolon দুই স্বাধীন clause জোড়ে; colon তালিকা/ব্যাখ্যার আগে।
+- উদাহরণ: "Its raining" → **It's** raining।
+
+**Elimination**
+- "No error" তখনই দিন যখন চেকলিস্টে কিছু মেলে না; বেশির ভাগ প্রশ্নে একটি ভুল থাকে, তাই আগে ভুল খুঁজুন।
+
 ## সম্ভাব্য প্রশ্ন
 
 1. Find the error: "He is junior than me."

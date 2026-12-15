@@ -133,6 +133,36 @@ minutes: 22
 - "Red tape" (আমলাতান্ত্রিক জটিলতা) ও "red-letter day" (স্মরণীয় দিন) গুলিয়ে ফেলা।
 - "Bolt from the blue" (অপ্রত্যাশিত) ও "blessing in disguise" গুলিয়ে ফেলা।
 
+## সমাধানের কৌশল
+
+**১) Idiom/Phrase-এর অর্থ নির্ণয়**
+1. শাব্দিক অর্থে নয়, **প্রতীকী অর্থে** ভাবুন (কারণ idiom আক্ষরিক হয় না)।
+2. idiom-এ থাকা মূল শব্দ (animal, body part, colour) দেখে অর্থ-গোষ্ঠী ধরুন।
+3. অপশনে আক্ষরিক অর্থের অপশন (ফাঁদ) বাদ দিন।
+- উদাহরণ: "A blessing in disguise" → আক্ষরিক নয়; অর্থ **আপাত খারাপ থেকে ভালো ফল**।
+- উদাহরণ: "To cry over spilt milk" → **অতীতের ক্ষতির জন্য অনর্থক আক্ষেপ**।
+
+**২) অর্থ-গোষ্ঠী ধরে মনে রাখা (নতুন ট্রিক)**
+| গোষ্ঠী | উদাহরণ ও অর্থ |
+|---|---|
+| বিপদ/অসুবিধা | in hot water (সমস্যায়), up in arms (ক্ষুব্ধ) |
+| টাকা/অভাব | hand to mouth (দিন আনি দিন খাই), a penny saved… |
+| ব্যর্থতা | to fall flat, to draw a blank, a lost cause |
+| সফলতা/সুযোগ | a feather in one's cap, to hit the jackpot |
+| কথা/গোপনীয়তা | to let the cat out of the bag (গোপন ফাঁস), beat about the bush (ঘুরিয়ে বলা) |
+- উদাহরণ: "To let the cat out of the bag" → গোপনীয়তা গোষ্ঠী → **গোপন কথা ফাঁস করা**।
+
+**৩) Idiom দিয়ে বাক্য পূরণ**
+1. বাক্যের ভাব (ইতিবাচক/নেতিবাচক) ধরুন।
+2. সেই ভাবের গোষ্ঠী থেকে idiom বেছে নিন।
+3. grammar (tense, subject) মিলিয়ে দেখুন।
+
+**Elimination**
+- ভাব বিপরীত হলে অপশন বাদ (যেমন সফলতা-প্রসঙ্গে "fall flat" নয়)।
+- একই শব্দ থাকা অপশন (hand/foot/head) তুলনা করে প্রসঙ্গ-মিল দেখুন।
+
+**মনে রাখুন:** "Once in a blue moon" = কদাচিৎ; "Piece of cake" = খুব সহজ; "Under the weather" = অসুস্থ — নিয়মিত পুনরাবৃত্তি করুন।
+
 ## সম্ভাব্য প্রশ্ন
 
 1. Meaning of "a white elephant".

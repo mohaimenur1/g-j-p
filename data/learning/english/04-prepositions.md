@@ -82,6 +82,36 @@ minutes: 20
 - "Angry with a person / at a thing" — ফাঁদ।
 - Between/among, beside/besides, in/into — অর্থের পার্থক্য।
 
+## সমাধানের কৌশল
+
+**১) Appropriate preposition (blank পূরণ)**
+1. blank-এর **ঠিক আগের শব্দ** (verb/adjective/noun) চিহ্নিত করুন — preposition বেশির ভাগই তার সঙ্গে বাঁধা (dependent preposition)।
+2. বাঁধা না হলে অর্থ দেখুন: স্থান/সময়/দিক/কারণ।
+3. অপশনে একটি মুখস্থ collocation মিললে তা-ই উত্তর।
+- উদাহরণ: "He is fond ____ music." → fond **of**। "She is good ____ English." → good **at**।
+
+**২) সময় ও স্থানের মূল নিয়ম**
+| ব্যবহার | preposition |
+|---|---|
+| নির্দিষ্ট সময়/ঘড়ি (at 5 pm, at night, at noon) | at |
+| দিন/তারিখ (on Friday, on 5 May) | on |
+| মাস/বছর/ঋতু/শতক (in May, in 1971) | in |
+| সময়কাল শেষে ভবিষ্যতে (in two days) | in |
+| শুরুর বিন্দু (since 2010) / সময়কাল (for 3 years) | since / for |
+| ছোট স্থান/বিন্দু (at the station) / বড় স্থান (in Dhaka) | at / in |
+- উদাহরণ: "The meeting is ____ Sunday." → **on**।
+
+**৩) Verb/adjective + preposition ভিন্ন অর্থ**
+- "laugh at" (উপহাস) vs "laugh with"; "look for" (খোঁজা) vs "look after" (যত্ন) — অর্থ মিলিয়ে নিন।
+- "Between" দুইয়ের মধ্যে, "among" দুইয়ের বেশি; "beside" = পাশে, "besides" = ছাড়াও।
+
+**Elimination**
+- Verb-এর সঙ্গে সম্পূর্ণ অসঙ্গত preposition (যেমন "die with a disease") আগে বাদ দিন: disease-এ **of/from**, অস্ত্রে **by**।
+- নিশ্চিত না হলে সবচেয়ে প্রচলিত collocation বেছে নিন; অপ্রচলিত অপশন সাধারণত distractor।
+
+**স্মরণ সহায়ক (নতুন)**
+- ভাবসূচক adjective + **of** (afraid, proud, jealous, fond, capable, aware, tired of); + **to** (kind to, married to, similar to, accustomed to); + **with** (angry with person, satisfied with, pleased with)।
+
 ## সম্ভাব্য প্রশ্ন
 
 1. Fill in: "She is fond ___ music."

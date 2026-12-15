@@ -91,6 +91,33 @@ minutes: 20
 - "Though...but" একসঙ্গে ব্যবহার ভুল: Though he is poor, he is honest।
 - "Hardly...than" ভুল: Hardly...when/before।
 
+## সমাধানের কৌশল
+
+**১) Sentence transformation (simple/complex/compound)**
+1. বাক্যের ধরন চিনুন: Simple = একটি clause; Compound = and/but/or/so; Complex = if/because/although/who/that/when ইত্যাদি।
+2. Simple → Complex: participle বা to-infinitive বা phrase-কে clause-এ ভাঙুন।
+- উদাহরণ: "Being ill, he stayed home." → "**As he was ill**, he stayed home." (complex)।
+- Complex → Compound: "Although he is poor, he is honest." → "He is poor **but** he is honest।"
+3. Affirmative ↔ Negative: "too…to" ↔ "so…that…not"; "as soon as" ↔ "no sooner…than"; "Everybody loves him" ↔ "There is none who does not love him।"
+- উদাহরণ: "He is too weak to walk." → "He is **so weak that he cannot walk**।"
+
+**২) Conditionals**
+| ধরন | if-clause | main clause |
+|---|---|---|
+| Type 0 (সত্য) | present | present |
+| Type 1 (সম্ভাব্য) | present | will/can + V1 |
+| Type 2 (অবাস্তব বর্তমান) | past (were সব subject-এ) | would + V1 |
+| Type 3 (অবাস্তব অতীত) | had + V3 | would have + V3 |
+- ধাপ: সময় ও সম্ভাবনা ঠিক করুন → ছক অনুযায়ী দুই অংশ মেলান।
+- উদাহরণ: "If I ____ you, I would apologise." → Type 2 → **were**।
+- উদাহরণ: "If he had studied, he ____ passed." → **would have**।
+- Inversion: "Had I known…" = If I had known; "Were I you…" = If I were you; "Should he come…" = If he should come।
+- "Unless" = if…not; unless-এর সঙ্গে negative বসে না।
+
+**Elimination**
+- if-এর পরে "would" থাকা অপশন বাদ। Type 3-এ "had + V3" ছাড়া সব বাদ।
+- "wish/as if" + past (বর্তমান অবাস্তব), wish + had V3 (অতীতের আক্ষেপ)।
+
 ## সম্ভাব্য প্রশ্ন
 
 1. Complete: "If I ___ a bird, I would fly."

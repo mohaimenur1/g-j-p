@@ -161,6 +161,30 @@ minutes: 25
 - Option-এ synonym ও antonym উভয়ই থাকে — প্রশ্ন কী চায় তা পুনরায় পড়ুন।
 - "Eminent" ≠ "imminent" (আসন্ন) ≠ "immanent"।
 
+## সমাধানের কৌশল
+
+**১) Synonym / Antonym প্রশ্ন**
+1. প্রশ্নে **synonym** না **antonym** চাওয়া হয়েছে — আগে নিশ্চিত হোন (বহু ছাত্র এখানেই ভুল করে)।
+2. শব্দটি চেনা থাকলে সরাসরি অর্থ মিলান; অপশনে বিপরীত অর্থ থাকলে সেটি antonym-এর ফাঁদ হতে পারে।
+3. শব্দ অচেনা হলে **word root / prefix / suffix** ভাঙুন: un-, in-, im-, dis-, mis- (নেতিবাচক); bene-/bon- (ভালো); mal-/mis- (খারাপ); pre- (আগে), post- (পরে), anti- (বিরোধী)।
+4. বাক্যে ব্যবহার থাকলে প্রসঙ্গ (positive/negative tone) ধরে অনুমান করুন।
+- উদাহরণ: "Benevolent" → bene = ভালো → synonym **kind**; antonym **malevolent/cruel**।
+- উদাহরণ: "Abundant" → synonym plentiful; antonym **scarce**।
+
+**Elimination**
+- প্রশ্নের শব্দের সঙ্গে হুবহু মিল/উচ্চারণ-সাদৃশ্য থাকা অপশন (যেমন affect/effect) সন্দেহ করুন।
+- দুটি অপশন নিজেরাই synonym হলে দুটোই সম্ভবত ভুল (কারণ উত্তর একটি)।
+- অনুভূতির স্তর (happy ≠ ecstatic) মিলিয়ে সবচেয়ে কাছের অপশন নিন।
+
+**২) Positive/negative গ্রুপিং (মেমোরি ট্রিক)**
+- ইতিবাচক অনুভূতি: generous, candid, diligent, frugal, humble।
+- নেতিবাচক: miser, arrogant, lazy, stubborn, cunning।
+- অচেনা শব্দে "অনুভূতি" ধরতে পারলেই অর্ধেক অপশন বাদ।
+
+**৩) সতর্কতা**
+- একই শব্দের একাধিক অর্থ: "bank, fair, light" — বাক্যের প্রসঙ্গ দেখুন।
+- Antonym-এ "un-/dis-" যোগ করা শব্দ নিরাপদ নয়; আসল প্রচলিত বিপরীত শব্দ খুঁজুন (যেমন: ancient ↔ modern, expand ↔ contract)।
+
 ## সম্ভাব্য প্রশ্ন
 
 1. Synonym of "abundant".

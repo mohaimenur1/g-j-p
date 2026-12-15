@@ -165,6 +165,36 @@ minutes: 20
 - Aviary (পাখি) ও apiary (মৌমাছি) — একটি অক্ষরের তফাত।
 - Plutocracy (ধনীর শাসন) বনাম Aristocracy।
 
+## সমাধানের কৌশল
+
+**১) One-word substitution**
+1. বর্ণনার **মূল সংকেত শব্দ** খুঁজুন (who studies, one who hates, fear of…, killing of…)।
+2. সংকেত অনুযায়ী root/suffix চিনুন:
+| সংকেত | মূল অংশ | উদাহরণ |
+|---|---|---|
+| fear of | -phobia | claustrophobia (বদ্ধ জায়গার ভয়), hydrophobia (পানি) |
+| study of | -ology | biology, geology |
+| killing of | -cide | homicide (মানুষ), suicide (নিজে), regicide (রাজা), fratricide (ভাই) |
+| rule/government by | -cracy | democracy, autocracy, bureaucracy |
+| lover/hater | -phile / -phobe/ miso- | bibliophile, misogynist |
+3. অপশনে মিলিয়ে নিন।
+- উদাহরণ: "One who hates mankind" → miso (ঘৃণা) + anthropos → **misanthropist**।
+- উদাহরণ: "Government by the few" → **oligarchy**।
+
+**২) Elimination**
+- বর্ণনায় মানুষ (person) চাইলে -ist/-er/-or যুক্ত অপশন; রোগ/ভয় চাইলে -phobia/-itis।
+- পরিচিত শব্দের সঙ্গে ভ্রান্তিকর রূপ (misanthrope vs philanthropist) আলাদা করুন: philanthropist = মানবপ্রেমী।
+
+**৩) Foreign words / Latin phrases**
+1. phrase-এর ভাষা (Latin/French) চিনুন; প্রচলিত বাক্যে অর্থ মনে রাখুন।
+2. উদাহরণ তালিকা (মুখস্থ):
+- ad hoc = নির্দিষ্ট উদ্দেশ্যে তাৎক্ষণিক; bona fide = সরল বিশ্বাসে/খাঁটি; alma mater = নিজের প্রতিষ্ঠান; status quo = বর্তমান অবস্থা; per capita = মাথাপিছু; vice versa = উল্টোটাও; de facto = বাস্তবে; carte blanche = পূর্ণ স্বাধীনতা।
+- উদাহরণ: "His **bona fide** intention" → **সরল/আন্তরিক**।
+
+**স্মরণ সহায়ক (নতুন)**
+- Latin ভাঙার ট্রিক: "per = প্রতি, de = থেকে, ad = প্রতি/দিকে, vice = পরিবর্তে" — অর্থ অনুমানে কাজে লাগে।
+- ⚠ যাচাই করুন: কিছু one-word অপশনে বানান পরীক্ষায় ভিন্ন আসতে পারে।
+
 ## সম্ভাব্য প্রশ্ন
 
 1. One word for "one who loves books".

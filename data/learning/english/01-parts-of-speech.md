@@ -94,6 +94,30 @@ minutes: 20
 - Hard / hardly, late / lately, near / nearly অর্থ আলাদা।
 - Elder/eldest শুধু পরিবারের সদস্য; elder-এর পরে than বসে না।
 
+## সমাধানের কৌশল
+
+**১) Parts of speech শনাক্তকরণ (বাক্যে শব্দটি কোন পদ)**
+1. শব্দটির আগে-পরে কী আছে দেখুন; পদ নির্ভর করে বাক্যে কাজের ওপর, শব্দের চেহারায় নয়।
+2. noun-এর সংকেত: the/a/an/my/this-এর পরে; verb-এর সংকেত: subject-এর পরে ক্রিয়া-কাজ; adjective: noun-এর আগে বা be-verb-এর পরে; adverb: verb/adjective-কে "কীভাবে/কখন/কতটা" বলে।
+3. -ly, -tion, -ment, -ness (noun), -ful, -ous, -able (adjective), -ize/-ify (verb) — suffix দেখে অনুমান করুন।
+- উদাহরণ: "He runs **fast**." → fast "runs"-কে বর্ণনা করছে, তাই adverb। "He is a **fast** runner." → noun-এর আগে, তাই adjective।
+
+**২) Right form of word (blank পূরণ)**
+1. blank-এর আগে article/possessive থাকলে noun বসবে; be-verb/linking verb-এর পরে adjective; verb-এর আগে/পরে adverb।
+2. অপশনের suffix দেখে noun/adjective/adverb আলাদা করুন, তারপর অবস্থান মেলান।
+- উদাহরণ: "She spoke ____ to the crowd. (confident / confidently / confidence)" → "spoke"-কে বর্ণনা করবে, তাই adverb → **confidently**।
+
+**৩) Uncountable noun / "to"-যুক্ত adjective**
+- অপশনে advices, informations, furnitures, equipments, luggages দেখলে সঙ্গে সঙ্গে বাদ দিন।
+- senior/junior/superior/inferior-এর পরে than নয়, **to** বসে। উদাহরণ: "He is senior ____ me." → **to**।
+
+**Elimination দ্রুত বুদ্ধি**
+- Singular/plural মিল না থাকলে অপশন বাদ; much/little (uncountable), many/few (countable) মিলিয়ে নিন।
+- একই শব্দের দুটি রূপ (noun/verb) পাশাপাশি থাকলে বাক্যের গঠনে verb দরকার কি না আগে ঠিক করুন।
+
+**স্মরণ সহায়ক (নতুন)**
+- Noun → "নাম"; Pronoun → "নামের বদলি"; Adjective → "নামের গুণ"; Adverb → "ক্রিয়ার গুণ" — এই চারটি সূত্রে প্রশ্ন বেশির ভাগ মিটে যায়।
+
 ## সম্ভাব্য প্রশ্ন
 
 1. Identify the part of speech of the underlined word: "He works hard."

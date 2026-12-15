@@ -91,6 +91,34 @@ minutes: 18
 - Wrong: He is the best of all boys → He is the best of the boys / better than all other boys।
 - Wrong: I go to the school daily (শিক্ষার্থী) → to school।
 
+## সমাধানের কৌশল
+
+**১) Article (a/an/the/কিছু না) বসানো**
+1. noun-টি নির্দিষ্ট (শ্রোতা জানে), একক (the sun), না অনির্দিষ্ট?
+2. পরের শব্দের **উচ্চারণ** দেখুন (বানান নয়): স্বরধ্বনি → an (an hour, an MP), ব্যঞ্জন ধ্বনি → a (a university, a European, a one-eyed man)।
+3. superlative, ordinal (the first), অনন্য বস্তু (the moon), নদী/সাগর/পর্বতমালা/ধর্মগ্রন্থের আগে the।
+4. ভাষা, খেলা, খাবার, সাধারণ বহুবচন, abstract noun সাধারণ অর্থে — article নয়।
+- উদাহরণ: "He is ____ honest man." → h অনুচ্চারিত → **an**। "____ Ganges is a river." → **The**।
+
+**২) Subject-verb agreement**
+1. আসল subject খুঁজুন (মাঝের prepositional phrase বাদ দিন)।
+2. সংকেত অনুযায়ী singular/plural ঠিক করুন:
+- each, every, either, neither, one of, everyone, nobody + **singular**।
+- "A number of" + plural; "The number of" + singular।
+- as well as, with, along with, together with → **প্রথম subject** অনুযায়ী verb।
+- Either…or / Neither…nor / Not only…but also → **কাছের subject** অনুযায়ী।
+- দুই অংশ মিলে এক জিনিস (bread and butter) → singular।
+- উদাহরণ: "The quality of the mangoes ____ poor. (is/are)" → subject "quality" → **is**।
+- উদাহরণ: "Neither the manager nor the clerks ____ present." → কাছের subject clerks → **were**।
+
+**Elimination**
+- Plural noun-এর আগে "a/an" থাকলে অপশন ভুল। "news, mathematics, physics, politics, economics" singular — are/were যুক্ত অপশন বাদ।
+- "The poor/rich/young" (adjective + the) = plural → verb plural।
+
+**স্মরণ সহায়ক (নতুন)**
+- Each/Every/One/Neither → "একক সংখ্যার দল" → সবসময় is/has/was।
+- Scissors, trousers, spectacles, pants → জোড়া জিনিস, plural verb (a pair of … হলে singular)।
+
 ## সম্ভাব্য প্রশ্ন
 
 1. Fill in with the correct article: "He is ___ honest man."

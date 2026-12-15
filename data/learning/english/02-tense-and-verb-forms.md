@@ -129,6 +129,41 @@ minutes: 22
 - Had + V3 vs Past Indefinite: দুটি ঘটনার পূর্বেরটি perfect।
 - "No sooner had he come than..." — had সহ inversion।
 
+## সমাধানের কৌশল
+
+**১) Tense-এর blank পূরণ**
+1. বাক্যের সময়-সংকেত খুঁজুন (signal word নিচে দেখুন)।
+2. subject singular/plural ঠিক করুন।
+3. সংকেত অনুযায়ী tense বেছে verb-এর রূপ বসান।
+
+| সংকেত | Tense |
+|---|---|
+| every day, always, usually, often | Present Indefinite |
+| now, at this moment, look!, listen! | Present Continuous |
+| already, just, yet, ever, never, so far | Present Perfect |
+| since, for (চলমান) | Present Perfect / Perfect Continuous |
+| yesterday, ago, last year, in 1971 | Past Indefinite |
+| when + past, while | Past Continuous (একটি চলমান কাজ) |
+| before/by the time + past | Past Perfect |
+| tomorrow, next week | Future Indefinite |
+
+- উদাহরণ: "I ____ here since 2020." → since → **have lived**। "She ____ already left when I arrived." → arrived-এর আগের কাজ → **had** left।
+
+**২) Sequence of tense (দুই clause)**
+1. main clause past হলে subordinate clause-ও সাধারণত past।
+2. ব্যতিক্রম: চিরন্তন সত্য সবসময় present। উদাহরণ: "The teacher said that the earth **moves** round the sun।"
+
+**৩) Verb form (V1/V2/V3, gerund/infinitive)**
+- did/does/do/can/will/may/must-এর পরে verb-এর **base form**। to-এর পরে base form (ব্যতিক্রম: look forward to, be used to, object to + V-ing)।
+- enjoy, avoid, mind, finish, suggest, stop, practise-এর পরে **V-ing**; want, hope, decide, refuse, manage, afford-এর পরে **to + V**।
+- উদাহরণ: "He avoided ____ the question. (to answer / answering)" → avoid + V-ing → **answering**।
+
+**Elimination**
+- অপশনে "did" থাকলে V2 বাদ (did not go ✔, did not went ✘)। has/have-এর পরে V3 ছাড়া সব বাদ।
+- "since" থাকলে simple past/present indefinite-এর অপশন সাধারণত ভুল।
+
+**মনে রাখুন (নতুন):** "since = কখন থেকে (বিন্দু), for = কত সময় (সময়কাল)" — since 2010, for ten years।
+
 ## সম্ভাব্য প্রশ্ন
 
 1. Right form: "He has been living here ___ 2010." (since/for)

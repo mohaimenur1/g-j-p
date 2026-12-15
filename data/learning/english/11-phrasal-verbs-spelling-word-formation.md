@@ -159,6 +159,32 @@ Verb + preposition/adverb মিলে নতুন অর্থ।
 - "Put up with" = সহ্য; "put up" আলাদা (থাকতে দেওয়া)।
 - Emigrate/immigrate উল্টে ফেলা।
 
+## সমাধানের কৌশল
+
+**১) Phrasal verb**
+1. verb + particle (up, down, off, out, in, on, over) — অর্থ **সম্পূর্ণ নতুন** হয়, আক্ষরিক নয়।
+2. বাক্যের প্রসঙ্গ দেখুন; একই verb-এর ভিন্ন particle ভিন্ন অর্থ দেয়।
+- উদাহরণ: "He **gave up** smoking." → give up = **ছেড়ে দেওয়া**। "The plane **took off**." → take off = **আকাশে ওঠা**।
+- সাধারণ: put off = পিছিয়ে দেওয়া; call off = বাতিল; carry out = সম্পন্ন করা; look into = তদন্ত; run out of = ফুরিয়ে যাওয়া।
+3. Elimination: আক্ষরিক অর্থের অপশন (যেমন give up = "উপরে দেওয়া") আগে বাদ দিন।
+
+**২) Spelling (শুদ্ধ বানান)**
+1. ধাপ: অপশনের বানান মনে মনে বলুন; সন্দেহের জায়গা (ie/ei, double letter, silent letter) পরীক্ষা করুন।
+2. নিয়ম: "i before e except after c" (receive, believe)।
+3. সাধারণ ভুল: accommodate (দুই c, দুই m), necessary (এক c, দুই s), separate (-par-), definitely, occurrence, embarrass।
+- উদাহরণ: (a) recieve (b) receive → **receive**।
+- মনে রাখার ট্রিক: necessary = "one Collar, two Sleeves" (১ c, ২ s)।
+
+**৩) Word formation (prefix/suffix)**
+1. নেতিবাচক prefix: un-, in-, im- (p/b/m-এর আগে: impossible), il- (l: illegal), ir- (r: irregular), dis-।
+2. Suffix দিয়ে পদ বদল: -tion/-ment/-ness (noun), -ive/-al/-ful (adjective), -ly (adverb), -ize/-en (verb)।
+- উদাহরণ: "____ (legal)" → **illegal** (l-এর আগে il-)।
+- উদাহরণ: "success → (adjective)" → **successful**।
+
+**Elimination**
+- অর্থ না জানলেও বানানে সম্ভাব্য অসম্ভব সংমিশ্রণ (যেমন "imlegal") বাদ দিন।
+- ⚠ যাচাই করুন: কিছু শব্দের বিকল্প (British/American) বানান আছে (colour/color); পরীক্ষায় অপশনে দুটোই থাকলে প্রশ্ন সম্ভবত অন্য কিছু যাচাই করছে।
+
 ## সম্ভাব্য প্রশ্ন
 
 1. Choose the correct spelling: (accommodate / accomodate)
