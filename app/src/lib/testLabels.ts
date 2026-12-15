@@ -1,0 +1,5 @@
+export function testLabels(bn: boolean) {
+  return bn
+    ? { start: "পরীক্ষা শুরু করো", loading: "প্রস্তুত হচ্ছে…", empty: "এখনো কোনো পাঠ সম্পন্ন হয়নি, বা প্রশ্ন নেই। আগে কিছু পাঠ সম্পন্ন করো।", time: "সময়", question: "প্রশ্ন", prev: "← আগের", next: "পরের →", submit: "জমা দাও", result: "ফল", passed: "পাস! 🏅", notYet: "এখনো হয়নি — ভুলগুলো দেখে পাঠ আবার পড়ো।", review: "যেগুলো ভুল/বাদ পড়েছে", yourAnswer: "তোমার উত্তর", answer: "সঠিক উত্তর", skipped: "উত্তর দাওনি", retry: "আবার দাও", back: "ফিরে যাও", answered: "উত্তর দেওয়া" }
+    : { start: "Start test", loading: "Preparing…", empty: "No completed lessons yet, or no questions. Complete some lessons first.", time: "Time", question: "Question", prev: "← Prev", next: "Next →", submit: "Submit", result: "Result", passed: "Passed! 🏅", notYet: "Not yet — review the misses and re-read the lessons.", review: "Missed or skipped", yourAnswer: "Your answer", answer: "Correct answer", skipped: "Not answered", retry: "Try again", back: "Back", answered: "answered" };
+}

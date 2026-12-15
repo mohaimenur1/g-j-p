@@ -83,3 +83,24 @@ export const EXAMS = [
   { slug: "ntrca", bn: "এনটিআরসিএ", en: "NTRCA" },
   { slug: "grade", bn: "গ্রেড ১১–২০", en: "Grade 11–20" },
 ];
+
+/** Split a lesson body into its '## ' sections (heading -> markdown). */
+export function sectionsOf(body: string): { heading: string; md: string }[] {
+  const out: { heading: string; md: string }[] = [];
+  let cur: { heading: string; md: string } | null = null;
+  for (const line of body.split('\n')) {
+    const m = line.match(/^##\s+(.+)$/);
+    if (m) { cur = { heading: m[1].trim(), md: '' }; out.push(cur); }
+    else if (cur) cur.md += line + '\n';
+  }
+  return out;
+}
+
+export const STAGES = [
+  { n: 1, bn: 'ধাপ ১: ভিত্তি', en: 'Stage 1: Foundations' },
+  { n: 2, bn: 'ধাপ ২: মূল প্রস্তুতি', en: 'Stage 2: Core' },
+  { n: 3, bn: 'ধাপ ৩: পরীক্ষা-প্রস্তুতি', en: 'Stage 3: Exam-ready' },
+];
+/** Lessons of a subject are split into 3 stages by order (index 0-based of n lessons). */
+export function stageIndex(i: number, n: number) { return Math.min(2, Math.floor((i * 3) / Math.max(1, n))); }
+export const PASS_PCT = 70;

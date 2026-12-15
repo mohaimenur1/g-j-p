@@ -3,9 +3,10 @@ import { notFound } from "next/navigation";
 import { marked } from "marked";
 import { db } from "@/lib/db";
 import { getLang } from "@/lib/i18n";
-import { SUBJECTS, loadLessons } from "@/lib/learn";
+import { PASS_PCT, SUBJECTS, loadLessons } from "@/lib/learn";
 import { CompleteButton, LessonList, ProgressBar } from "@/components/LessonProgress";
 import LessonNote from "@/components/LessonNote";
+import LessonQuiz from "@/components/LessonQuiz";
 
 export const dynamic = "force-dynamic";
 
@@ -24,6 +25,10 @@ export default async function Lesson({ params }: { params: Promise<{ subject: st
 
   const topic = l.topic ? await db.topic.findFirst({ where: { nameEn: l.topic }, include: { subject: true } }) : null;
   const qCount = topic ? await db.question.count({ where: { topicId: topic.id } }) : 0;
+  const quizQs = topic && qCount > 0
+    ? (await db.question.findMany({ where: { topicId: topic.id } })).sort(() => Math.random() - 0.5).slice(0, 5)
+        .map((q) => ({ id: q.id, text: q.text, options: [q.optionA, q.optionB, q.optionC, q.optionD], correct: q.correct, explanation: q.explanation }))
+    : [];
   const s = SUBJECTS[subject];
   const items = list.map((x) => ({ id: x.id, href: href(x), title: x.title, minutes: x.minutes }));
   const minLabel = bn ? "মিনিট" : "min";
@@ -63,6 +68,11 @@ export default async function Lesson({ params }: { params: Promise<{ subject: st
 
         <div className="mt-8 flex flex-col gap-4 border-t pt-5">
           <LessonNote id={l.id} label={bn ? "আমার নোট" : "My notes"} placeholder={bn ? "এই পাঠ সম্পর্কে নিজের নোট লিখে রাখো…" : "Write your own notes for this lesson…"} savedLabel={bn ? "সংরক্ষিত" : "Saved"} />
+          {quizQs.length > 0 && (
+            <LessonQuiz lessonId={l.id} questions={quizQs} passPct={PASS_PCT} nextLesson={next ? { href: href(next), title: next.title } : null} labels={bn
+              ? { title: "পাঠ-শেষের কুইজ", intro: `এই টপিকের ${quizQs.length}টি প্রশ্ন। ${PASS_PCT}% বা বেশি পেলে পাঠ সম্পন্ন হবে।`, start: "কুইজ শুরু করো", correct: "সঠিক ✓", wrong: "ভুল ✗", answer: "সঠিক উত্তর", next: "পরের প্রশ্ন", finish: "শেষ করো", result: "ফল", passed: "পাস! পাঠটি সম্পন্ন হিসেবে চিহ্নিত হলো।", notYet: "এখনো হয়নি — পাঠটি আবার পড়ে চেষ্টা করো।", retry: "আবার চেষ্টা করো", best: "সেরা ফল", wellDone: "সঠিক", review: "যেগুলো ভুল হয়েছে — আবার দেখো", none: "সব ঠিক! দারুণ।", tip: "পাঠের ‘সমাধানের কৌশল’ অংশটি আবার পড়ো", nextTarget: "পরের লক্ষ্য", yourAnswer: "তোমার উত্তর", saved: "ভুলগুলো পরে পুনরাবৃত্তির জন্য সংরক্ষিত" }
+              : { title: "End-of-lesson quiz", intro: `${quizQs.length} questions from this topic. Score ${PASS_PCT}%+ to complete the lesson.`, start: "Start quiz", correct: "Correct ✓", wrong: "Wrong ✗", answer: "Correct answer", next: "Next", finish: "Finish", result: "Result", passed: "Passed! Lesson marked complete.", notYet: "Not yet — re-read the lesson and try again.", retry: "Try again", best: "Best", wellDone: "Correct", review: "Missed — review these", none: "All correct! Great.", tip: "Re-read the lesson section ‘How to solve’", nextTarget: "Next target", yourAnswer: "Your answer", saved: "misses saved for later review" }} />
+          )}
           {topic && qCount > 0 && (
             <Link href={`/practice/${topic.subject.slug}/${topic.slug}`} className="flex items-center justify-between rounded-xl border bg-surface p-4 hover:bg-surface2">
               <span><span className="block font-semibold">{bn ? "দ্রুত যাচাই" : "Quick check"}</span><span className="text-sm text-muted">{bn ? `এই টপিকের ${qCount}টি প্রশ্ন অনুশীলন করো` : `Practise ${qCount} questions on this topic`}</span></span>

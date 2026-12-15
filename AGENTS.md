@@ -16,21 +16,18 @@ No other file needs to be read first. (`HANDOFF.md` is only a pointer to this fi
 - Stop the dev server before `npx prisma generate` (Windows file-lock EPERM otherwise).
 - Do not present AI-drafted questions or notes as verified; they are marked `ai-draft` / "unreviewed".
 - Don't commit/push unless the user asks.
+- **Commits must be authored only by the user (their git identity). Never add a `Co-Authored-By: Claude` trailer or any AI attribution to commits/PRs** (user instruction 2026-12-15; it made Claude show as a GitHub contributor).
 
 ---
 ## 1. WHERE WE STOPPED (exact state)
 
-**Last real task:** the user asked for learning material ("analyze each and every topic of those exam syllabus and give me learning material by subject and then topic wise"). Eight research/writing agents ran in parallel; the user then said "stop there now", so they were **killed mid-run**. Partial output is in `E:\ppp\data\learning\<subject>\` (see §4).
+**Current state (2026-12-15):** /learn is built and all notes have solving tricks (see §2 for what is done). The older history below is kept for context.
 
-**User's last questions (answered in chat, no code written):**
-1. "if i run the project i see those new data which is for learning?" → **No.** Notes are only Markdown files; the app has no `/learn` section yet.
-2. "is the /learn seems like a learning platform where i can go through the topic just like udemy…?" → plan was a lighter study-guide; I **proposed a Udemy-style course layout** (course per exam → sections=subjects → lessons, curriculum sidebar, progress %, "continue where you left off", Prev/Next, section quizzes; later: search, personal notes, study plan). No video. **The user has NOT chosen yet. Ask, or default to Udemy-style.**
-3. "if i am continuing from here with antigravity agent then what is the procedure???" → handoff file.
-4. "save every context and the last prompt" → this file; latest: "each and everything also store in agents.md which already created because when i am using claude and when i am using antigravity dont know" → everything is now consolidated here.
+**Older notes (history):** earlier the user asked for learning material; 8 agents were killed mid-run, then everything was finished one subject at a time.
 
 **Update (2026-12-13):** user said "yes gather the data one by one" (= go Udemy-style + write missing subjects sequentially). **Bangla notes 01–09 now written** in `data/learning/bangla/`. `/learn` NOT built yet. Computer notes 01–06 also written. Mental ability notes 01–06 written too. Geography notes 01–07 written too. Ethics notes 01–05 written too — **all subjects now have draft notes**. Science (9) and intl-affairs (7) gaps filled. Next: review/spot-check (⚠ items — esp. time-sensitive: Ganges treaty expiry Dec 2026, LDC graduation, cyber law, COP dates), then /learn extras (search, personal notes, study plan) and importing the topic questions as per-lesson quizzes.
 
-**/learn BUILT (2026-12-13), file-based (no DB change, no prisma generate needed):** `app/src/lib/learn.ts` reads `data/learning/<subject>/NN-*.md` on every request; pages `app/src/app/learn/page.tsx` + `learn/[subject]/[slug]/page.tsx`; `components/LessonProgress.tsx` keeps progress in browser localStorage (not DB). `marked` added as a real dependency. Nav has a Learn tab. New notes appear automatically. **Added 2026-12-13:** lesson search (`/learn?q=...`, server-side substring over title+body, snippet results) and per-lesson personal notes (`components/LessonNote.tsx`, localStorage key `learn-note:<id>`). Still to do: study plan (30/60/90 days), flashcards, in-lesson quiz beyond the link to topic practice, DB-backed progress/notes (currently browser-only).
+**/learn BUILT (2026-12-13), file-based (no DB change, no prisma generate needed):** `app/src/lib/learn.ts` reads `data/learning/<subject>/NN-*.md` on every request; pages `app/src/app/learn/page.tsx` + `learn/[subject]/[slug]/page.tsx`; `components/LessonProgress.tsx` keeps progress in browser localStorage (not DB). `marked` added as a real dependency. Nav has a Learn tab. New notes appear automatically. **Added 2026-12-13:** lesson search (`/learn?q=...`, server-side substring over title+body, snippet results) and per-lesson personal notes (`components/LessonNote.tsx`, localStorage key `learn-note:<id>`). **2026-12-13:** added bangla/10 (Bangladesh literature & awards). **2026-12-13 (latest):** user asked "topic wise give me the lesson preparation, also add the tricks to memorise and how to solve each and every thing" → built topic-wise page `/learn/<subject>` (app/src/app/learn/[subject]/page.tsx; per-lesson accordions: how to solve / memory tricks / traps, extracted from `## সমাধানের কৌশল`, `## শর্টকাট ও কৌশল`, `## মনে রাখার কৌশল`, `## পরীক্ষায় ফাঁদ…`) and launched 8 background agents appending a `## সমাধানের কৌশল` section to every lesson file (DONE for all 93 lessons; agents flagged for spot-check: english 02/06/10, bangla 09 metre, ⚠ items; check: `grep -L "সমাধানের কৌশল" data/learning/*/[0-9]*.md`). **User-supplied source material** goes in `data/sources/<subject>/` (md + img/); first one: bangla/01-sahitya-jug-bibhag (screenshot copy of E:\ppp\download.png), merged into bangla/08 lesson 1. Still to do: study plan (30/60/90 days), flashcards, in-lesson quiz beyond the link to topic practice, DB-backed progress/notes (currently browser-only).
 
 **Nothing is half-edited in the code.** App compiles (`npx tsc --noEmit` clean at last code change) and runs. Unfinished: learning content + `/learn` feature.
 
@@ -41,15 +38,13 @@ No other file needs to be read first. (`HANDOFF.md` is only a pointer to this fi
 
 ---
 ## 2. WHAT TO DO NEXT (recommended order)
-1. **Confirm with the user:** Udemy-style course layout vs simple reader. Also confirm defaults that were *assumed, not answered*: lesson language = **Bangla only**, depth = **short revision notes (~5 min/lesson)**, study-plan lengths **30/60/90 days**.
-2. **Build `/learn`** (existing notes should appear immediately):
-   - Prisma: `Lesson(id, topicId, title, order, minutes, bodyMarkdown, source, reviewed)`, `LessonProgress(lessonId, status, completedAt)`, optional `LessonQuestion` link; `npx prisma db push` (stop dev server first if `generate` fails).
-   - Importer `scripts/importLessons.ts` (+ optional `/import` UI): reads `data/learning/**/NN-*.md`. Front matter: `subject`, `topic` (must equal an existing `Topic.nameEn`), `topicBn`, `exams: [bcs, bank, ntrca, grade]`, `importance`, `minutes`. Body: `# title`, then `## পাঠ N: …` lessons (split on these), plus `## মনে রাখার কৌশল`, `## পরীক্ষায় ফাঁদ ও সাধারণ ভুল`, `## সম্ভাব্য প্রশ্ন` (math/mental: `## অনুশীলনের জন্য প্রশ্ন`), `## উৎস`. Skip `_syllabus*.md` (reference only).
-   - Pages: `/learn` (courses) → course overview (sections, % complete) → lesson reader with curriculum sidebar (drawer on mobile), Prev/Next, "Mark complete & continue", quick check (3–5 questions via `Question.topicId`), "Continue learning" on home. Markdown via `marked`/`react-markdown`; style tables.
-   - Mark every lesson **"unreviewed AI draft"** in the UI.
-3. **Finish missing learning content**, one subject at a time (Bangla first), reviewing each before the next (user said "do it one by one"). See §4.
-4. Later: `/plan` study plan, flashcards, search, personal notes (`docs/06-LEARNING-PLAN.md`).
-5. Replace guessed exam patterns for Bank/NTRCA/Grade in `prisma/seed.ts` when the user supplies real circulars (only BCS is reliable). **Seed wipes data** — afterwards re-run `npm run import -- data/questions/<file>.csv` for every CSV, or rewrite seed to keep questions.
+**Tutor plan (docs/07-TUTOR-PLAN.md):** user pasted a Korean-tutor prompt and asked to adapt it. Step 1 DONE 2026-12-15: end-of-lesson quiz (components/LessonQuiz.tsx; 5 random topic questions, >=70% = lesson complete, best score in localStorage `learn-quiz`) + stage card (3 stages per subject, `STAGES`/`stageIndex` in lib/learn.ts, StageCard in LessonProgress.tsx). Step 2 DONE 2026-12-15: quiz result screen lists missed questions (your answer vs correct + explanation), tip to re-read সমাধানের কৌশল, next-lesson link when passed; misses saved to localStorage `learn-missed` (id -> question+lessonId) for step 4. Step 3 DONE 2026-12-15: stage test `/learn/<subject>/test/<1-3>` (15 q, 45 s each, no feedback until submit, >=70% = stage passed, badge in StageCard, key localStorage `learn-stage-pass`) and weekly test `/learn/weekly` (20 q from lessons completed in last 7 days via `learn-done-at`, else all completed); server action app/learn/actions.ts buildTest; components/LearnTest.tsx; labels lib/testLabels.ts; misses go to `learn-missed`. Next:, 4 review queue, 5 study plan.
+**Lesson splitting (2026-12-15):** user said one lesson has too much content (e.g. লোকসাহিত্য) and wants big topics as separate completable lessons. Bangla literature split into 08a–08g (incl. new folk-literature 08f, 08g) and 09a–09j; originals archived in data/_archive/bangla/. Same split can be applied to other big lessons on request (ids change, so old localStorage progress for those lessons is lost).
+**UI/UX master prompt (2026-12-15):** user pasted a Korean-website UI/UX master prompt and asked to convert it for this project → `docs/08-UIUX-MASTER-PROMPT.md` (Phase 1 = analysis report only, wait for approval; Phase 2 = implement). NOT executed yet — wait for the user to say go.
+**Already DONE (do not redo):** Udemy-style `/learn` (file-based, no DB tables; progress + personal notes in browser localStorage), lesson search, topic-wise page `/learn/<subject>` with How-to-solve / Memory-tricks / Traps panels, notes for all 11 subjects (94 lessons incl. bangla/07a) each with a `## সমাধানের কৌশল` section.
+1. **Ask the user which next:** (a) 30/60/90-day study plan `/plan`, (b) fact-check pass on ⚠ items (esp. english 02/06/10, bangla 09 metre, time-sensitive: Ganges treaty, LDC graduation, cyber law, COP dates), (c) flashcards, (d) in-lesson quiz, (e) DB-backed progress/notes, (f) NTRCA subject-specific content (needs level + subject from the user).
+2. User-supplied images/PDFs: save under `data/sources/<subject>/`, then merge into the right lesson (or add a new lesson file; `07a-`-style names sort between numbered files; images go in `app/public/learn-img/`).
+3. Replace guessed exam patterns for Bank/NTRCA/Grade in `prisma/seed.ts` when the user supplies real circulars (only BCS is reliable). **Seed wipes data** — afterwards re-run `npm run import -- data/questions/<file>.csv` for every CSV.
 
 ---
 ## 3. THE PROJECT
@@ -73,12 +68,13 @@ E:\ppp\
   AGENTS.md (this), HANDOFF.md (pointer)
   docs\01..06 (.md + .pdf)       plan, data sources, tech stack, exam coverage, open-data plan, learning plan
   data\questions\*.csv           1,089 AI-drafted questions (ALREADY imported into DB)
-  data\learning\<subject>\       AI-drafted learning notes (NOT in the app yet)
+  data\learning\<subject>\       AI-drafted learning notes (shown in the app at /learn, read from disk on every request)
+  data\sources\<subject>\        user-supplied reference material (md + img), not shown in the app
   app\
     prisma\schema.prisma         ExamFamily, ExamType, ExamBlueprint, Subject, Topic, Question, Attempt, AttemptQuestion, Bookmark, QuestionReport
     prisma\seed.ts               subjects/topics, 4 exam types + blueprints
     src\lib\                     db.ts, i18n.ts (bn/en dictionary, cookie `lang`, tr/nm/num helpers), scoring.ts, buildExam.ts, importQuestions.ts
-    src\app\                     / , exam/[family], practice/[subject]/[topic], attempt/[id], result/[id], dashboard, saved, import, api/{attempts,bookmarks,reports,practice}
+    src\app\                     / , learn, learn/[subject], learn/[subject]/[slug], exam/[family], practice/[subject]/[topic], attempt/[id], result/[id], dashboard, saved, import, api/{attempts,bookmarks,reports,practice}
     src\components\              ExamPlayer, PracticeSession, QuestionTools, NavLinks, ThemeToggle, LangToggle, ImportForm
     src\app\globals.css          design tokens (light + dark)
     scripts\import.ts            CSV importer CLI
@@ -113,7 +109,7 @@ Facts flagged uncertain by drafting agents (spot-check): Constitution article nu
 | banking | 8 + syllabus | decent |
 | science | **9** + syllabus | physics ×3, chemistry ×2, then 2026-12-13: cell/plant/genetics, human body, nutrition/disease/health, inventions & scientists (topics `Physics`,`Chemistry`,`Biology & Health`,`Inventions & Scientists`) |
 | intl-affairs | **7** + syllabus | UN, agencies/courts, regional bodies, countries/capitals (not truncated — checked) + 2026-12-13: world history, Bangladesh & the world, Nobel/days/indexes |
-| bangla | **9** (01–09, ai-draft, unreviewed) | written this session; Grammar ×5, Vocabulary ×2, Literature ×2 — needs spot-check |
+| bangla | **27** (01–07 grammar/vocab, 07a যুগবিভাগ from user slide, 08a–08g ancient/medieval/folk literature, 09a–09j modern literature, 10 Bangladesh literature; originals 08/09 archived in data/_archive/bangla/; ai-draft, unreviewed) | written this session; Grammar ×5, Vocabulary ×2, Literature ×2 — needs spot-check |
 | computer | **6** (01–06, ai-draft) | written 2026-12-13: history/generations, hardware/number systems/logic, software/OS/Office, networking, programming/DB, ICT-Bangladesh/security/emerging |
 | mental | **6** (01–06, ai-draft) | written 2026-12-13: series, analogy/coding, direction/blood/ranking, syllogism, clock/calendar, counting/cube/dice. Worked examples numerically checked |
 | geography | **7** (01–07, ai-draft) | written 2026-12-13: solar system/earth, structure/rocks/landforms, atmosphere/climate, oceans/continents/records (world), environment/pollution, treaties + BD law, disasters + BD management. Topics: `Geography` ×4, `Environment & Disaster` ×3. Bangladesh geography itself lives in bd-affairs/20–23 |
@@ -154,8 +150,10 @@ Wants step-by-step progress, short plain explanations, honest answers about what
 20. "if i am continuing from here with antigravity agent then what is the procedure???"
 21. "what you are doing to also doing for antigravity agent, means when i shift from here to antigravity then that agent can understand what is the last step to start working. save every context and the last prompt as well"
 23. (2026-12-13) "Where was I last?" → "yes gather the data one by one"
+25. (2026-12-15) "i need to focus on preparation. lesson wise progress. less wise complement. implement that like that way" + pasted Korean-tutor prompt: "convert it as this project and then implement that one by one, tell me which stage it now"
+24. (2026-12-13) "do it next" ×N; "data collecting to the next"; "now i can get prepare from that lesson"; "topic wise give me the lesson preparation also add the tricks to memorise and how to solve each and every thing"
 22. (earlier) **PROMPT (verbatim):** "each and everything also store in agents.md which already created because when i am using claude and when i am using antigravity dont know"
 
 ---
 ## 8. FIRST MESSAGE TO SEND THE USER WHEN YOU START
-"I've read AGENTS.md. Last time we stopped with the learning notes partly written (English, Bangladesh affairs, Math, Banking mostly done; Bangla, Computer, Ethics, Geography, Mental ability missing) and the /learn section not built. Do you want the Udemy-style course layout (course → sections → lessons with sidebar and progress) or the simple reader? Then I'll build it and load the existing notes."
+"I've read AGENTS.md. The /learn section is built (94 lessons across 11 subjects, with search, personal notes, topic-wise pages and solving/memory tricks). Everything is an unreviewed AI draft. What next: a 30/60/90-day study plan, a fact-check pass on the ⚠ items, flashcards, or more source material from you?"
