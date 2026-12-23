@@ -47,7 +47,7 @@ minutes: 20
 - Only → none but / nothing but।
 
 **Degree transformation**
-- Positive: Dhaka is as large as no other city in Bangladesh।
+- Positive: No other city in Bangladesh is as large as Dhaka।
 - Comparative: Dhaka is larger than any other city in Bangladesh।
 - Superlative: Dhaka is the largest city in Bangladesh।
 - Very few cities in Bangladesh are as large as Dhaka (positive)।
@@ -131,3 +131,4 @@ minutes: 20
 
 ## উৎস
 জ্ঞান থেকে লেখা — যাচাই করা হয়নি (মান্য ব্যাকরণের সুপরিচিত নিয়ম)
+যাচাই ২০২৬-১২-১৫: British Council LearnEnglish (conditionals), EF (unless), englishgrammar.org (degree transformation)

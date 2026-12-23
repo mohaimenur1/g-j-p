@@ -208,3 +208,4 @@ minutes: 20
 
 ## উৎস
 জ্ঞান থেকে লেখা — যাচাই করা হয়নি (প্রচলিত অভিধানসম্মত)
+যাচাই ২০২৬-১২-১৫: Merriam-Webster, Dictionary.com, Wiktionary (misanthrope, agnostic/atheist, omnivorous, hoi polloi, fait accompli)

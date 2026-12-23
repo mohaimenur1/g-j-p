@@ -177,3 +177,4 @@ minutes: 22
 
 ## উৎস
 জ্ঞান থেকে লেখা — যাচাই করা হয়নি (মান্য ব্যাকরণের সুপরিচিত নিয়ম)
+যাচাই ২০২৬-১২-১৫: Oxford Learner's Dictionaries (for/since), Cambridge English, Purdue OWL (irregular verbs), Oxford University Press blog, British Council LearnEnglish

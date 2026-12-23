@@ -176,3 +176,4 @@ minutes: 22
 
 ## উৎস
 জ্ঞান থেকে লেখা — যাচাই করা হয়নি (প্রচলিত অভিধানসম্মত অর্থ)
+যাচাই ২০২৬-১২-১৫: Oxford Learner's, Merriam-Webster, Phrase Finder, Wiktionary (white elephant, mare's nest, Greek calends)

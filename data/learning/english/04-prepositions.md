@@ -61,7 +61,7 @@ minutes: 20
 - Prepositional phrases: in spite of, on account of, in case of, with a view to, in order to, for the sake of, by means of, in favour of, on behalf of, with regard to, in addition to, in front of।
 - Look forward **to** + V-ing; object to + V-ing; be used to + V-ing (এগুলোতে to একটি preposition)।
 - Different + from (পছন্দের)। Compared **to** (সাদৃশ্য দেখাতে) / compared **with** (পার্থক্য/তুলনা)।
-- Die **of** (রোগ), die **from** (আঘাত/অবহেলা), die **for** (দেশ)।
+- Die **of** (রোগ), die **from** (আঘাত/অবহেলা), die **for** (দেশ)। (আধুনিক অভিধানে of/from দুটোই চলে; পরীক্ষার কী-তে রোগ হলে সাধারণত of।)
 - Congratulate on; sympathise with; Beware of; Aim at।
 - Hear **of/about**; hear **from** (চিঠি পাওয়া)।
 - Cure ... **of** a disease; recover **from**; free **from/of**।
@@ -69,7 +69,7 @@ minutes: 20
 ## মনে রাখার কৌশল
 
 - Time: AT সময়বিন্দু, ON দিন/তারিখ, IN মাস-বছর-ঋতু (ছোট থেকে বড় — At ছোট, On মাঝারি, In বড়)।
-- "ABOUT" ছাড়া verb: **DEMAREA** — Discuss, Enter, Marry, Attend, Reach, Explain? — আসলে ৩-৪টি মনে রাখুন: discuss, marry, enter, attend, resemble, reach, approach।
+- Preposition ছাড়া (সরাসরি object) verb: discuss, marry, enter, attend, resemble, reach, approach — এই সাতটি মনে রাখুন।
 - নিজে একটি তালিকা বানিয়ে প্রতিদিন ১০টি করে লিখে মুখস্থ করুন।
 
 ## পরীক্ষায় ফাঁদ ও সাধারণ ভুল
@@ -125,3 +125,4 @@ minutes: 20
 
 ## উৎস
 জ্ঞান থেকে লেখা — যাচাই করা হয়নি (মান্য ব্যাকরণের সুপরিচিত নিয়ম)
+যাচাই ২০২৬-১২-১৫: Merriam-Webster (different, compare, die of), Oxford Learner's Dictionaries (angry), perfectyourenglish / englishgrammar.org (verbs without prepositions)

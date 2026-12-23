@@ -98,3 +98,4 @@ minutes: 15
 
 ## উৎস
 জ্ঞান থেকে লেখা — যাচাই করা হয়নি (ai-draft)
+যাচাই ২০২৬-১২-১৫: Columbia Univ. Computing History, Computer Hope

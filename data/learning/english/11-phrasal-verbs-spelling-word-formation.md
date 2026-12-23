@@ -193,8 +193,9 @@ Verb + preposition/adverb মিলে নতুন অর্থ।
 4. Choose the right word: "The ___ of the school is strict." (principal/principle)
 5. "Call off" means —
 6. Noun form of "decide".
-7. "He is ___ to success." (accept/except confusion style) — choose between "advice/advise".
+7. "He gave me good ___." — choose between "advice/advise". (উত্তর: advice, noun)
 8. "Turn down" means —
 
 ## উৎস
 জ্ঞান থেকে লেখা — যাচাই করা হয়নি (প্রচলিত অভিধানসম্মত)
+যাচাই ২০২৬-১২-১৫: Oxford/OED, Merriam-Webster, Grammarly, QuillBot, Dictionary.com (judgement, licence/practise)

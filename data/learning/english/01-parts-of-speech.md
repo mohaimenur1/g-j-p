@@ -37,7 +37,7 @@ minutes: 20
 - Preposition-এর পরে object form: between you and me (Wrong: between you and I)।
 - "Let" এর পরে object: Let him go।
 - Who = subject, Whom = object: The man whom I met।
-- Each other = দুজন; one another = দুইয়ের বেশি (ঐতিহ্যবাহী নিয়ম)।
+- Each other = দুজন; one another = দুইয়ের বেশি (ঐতিহ্যবাহী নিয়ম; আধুনিক অভিধানে দুটো প্রায় সমার্থক — তবে বাংলাদেশি পরীক্ষার কী ঐতিহ্যবাহী নিয়মই মানে)।
 - Its (মালিকানা) ≠ It's (it is): The dog wagged its tail।
 
 ## পাঠ ২: Adjective ও Adverb
@@ -130,3 +130,4 @@ minutes: 20
 
 ## উৎস
 জ্ঞান থেকে লেখা — যাচাই করা হয়নি (মান্য ব্যাকরণের সুপরিচিত নিয়ম)
+যাচাই ২০২৬-১২-১৫: Merriam-Webster, British Council LearnEnglish, Grammarist, Grammarphobia, Merriam-Webster (elder/older)

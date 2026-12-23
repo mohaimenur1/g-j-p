@@ -32,7 +32,7 @@ minutes: 18
 - Go to school/college/bed/hospital/prison/church (মূল উদ্দেশ্য) — the বসে না: He goes to school। (ভবনে গেলে: He went to the school to meet the teacher।)
 - by bus, by car, at night, at noon, at dawn (day: in the morning)।
 - Possessive-এর সাথে: my the book — ভুল।
-- Title: Prime Minister Hasina; তবে the Prime Minister।
+- Title: Professor Rahman / Doctor Khan; তবে the Professor, the Doctor।
 
 **a/an এর অতিরিক্ত ব্যবহার**
 - একটি অর্থে: a month, as a rule, such a man, quite a few, many a man (+ singular verb), what a pity, half an hour, a lot of, a little, a few (কিছু), few (প্রায় নেই), little।
@@ -132,3 +132,4 @@ minutes: 18
 
 ## উৎস
 জ্ঞান থেকে লেখা — যাচাই করা হয়নি (মান্য ব্যাকরণের সুপরিচিত নিয়ম)
+যাচাই ২০২৬-১২-১৫: Merriam-Webster (a/an), Univ. of Wisconsin writing center, LawProse, Macmillan handbook, GrammarBook, Grammar Monster (plurals)

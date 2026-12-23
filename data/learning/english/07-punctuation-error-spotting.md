@@ -15,7 +15,7 @@ minutes: 20
 | Full stop (.) | বিবৃতি/আদেশ বাক্যের শেষে; সংক্ষেপে | He came. Dr. Rahman |
 | Comma (,) | তালিকা, সম্বোধন, সংযোজক-পূর্ব, অতিরিক্ত তথ্য | Rahim, Karim and Salam; Friends, listen. |
 | Semicolon (;) | সম্পর্কিত দুটি independent clause | He was tired; he went to bed. |
-| Colon (:) | তালিকা/ব্যাখ্যা/উদ্ধৃতির আগে | He bought: rice, oil, salt. |
+| Colon (:) | তালিকা/ব্যাখ্যা/উদ্ধৃতির আগে | He bought three things: rice, oil, salt. (colon-এর আগে পূর্ণ বাক্য থাকতে হবে; "He bought:" ভুল) |
 | Question mark (?) | সরাসরি প্রশ্নে | Where are you going? |
 | Exclamation (!) | আবেগ | What a day! |
 | Apostrophe (') | মালিকানা; সংক্ষেপ | Rahim's book; don't |
@@ -58,10 +58,10 @@ minutes: 20
 - Wrong: I feel badly → I feel bad।
 - Wrong: the most unkindest cut — double superlative।
 - Wrong: He is the elder of the three → eldest।
-- Wrong: Of the two sisters, she is the taller → the taller (দুজনে the সঠিক)।
+- Correct: Of the two sisters, she is the taller (দুজনের মধ্যে comparative-এর আগে the বসে — এটি শুদ্ধ; "the tallest" দিলে ভুল)।
 
 **৫. Preposition ও অতিরিক্ত শব্দ**
-- Wrong: discuss about, return back, repeat again, reason is because, cousin brother, more better, one of the best.
+- Wrong: discuss about, return back, repeat again, reason is because, cousin brother, more better। (এখানে "one of the best" ভুল নয় — শুদ্ধ; ভুল হলো "one of the best boy")।
 - Wrong: He cannot hardly walk (double negative) → can hardly।
 - Wrong: I do not know nothing → anything।
 - Wrong: Though poor, but honest → Though poor, he is honest।
@@ -147,3 +147,4 @@ minutes: 20
 
 ## উৎস
 জ্ঞান থেকে লেখা — যাচাই করা হয়নি (মান্য ব্যাকরণের সুপরিচিত নিয়ম)
+যাচাই ২০২৬-১২-১৫: Scribbr, Emory style guide, Grammar Monster, Masterclass (colon ও one-of নিয়ম)

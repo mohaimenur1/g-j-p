@@ -198,3 +198,4 @@ minutes: 25
 
 ## উৎস
 জ্ঞান থেকে লেখা — যাচাই করা হয়নি (প্রচলিত অভিধানসম্মত সমার্থক শব্দ)
+যাচাই ২০২৬-১২-১৫: Merriam-Webster, Oxford Learner's, Vocabulary.com, Dictionary.com (ameliorate, prodigal — sampled only)

@@ -126,3 +126,4 @@ minutes: 22
 
 ## উৎস
 জ্ঞান থেকে লেখা — যাচাই করা হয়নি (মান্য ব্যাকরণের সুপরিচিত নিয়ম)
+যাচাই ২০২৬-১২-১৫: British Council LearnEnglish (reported speech), EnglishClub (backshift)
